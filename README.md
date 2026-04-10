@@ -1,6 +1,6 @@
 # Three Musket — Multiplayer FPS (jMonkeyEngine)
 
-**Portfolio copy — Kerry Wang** ([@iKerryWang](https://github.com/iKerryWang))  
+**Portfolio copy — Kerry Wang** ([@iKerryWang](https://github.com/iKerryWang)) · **Repository:** [github.com/iKerryWang/FPS](https://github.com/iKerryWang/FPS)  
 Team course project originally developed with collaborators; this repository is maintained for internship and recruiter review.
 
 ## Highlights (my contributions)
