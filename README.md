@@ -9,8 +9,6 @@ Team course project originally developed with collaborators; this repository is 
 - Implemented **weapon systems** (shooting, reload, gun animation and feedback), **difficulty / mode hooks** (e.g. pause and mode selection flow), and **dynamic targets** (movement, health, regen, return fire, and win conditions).
 - Integrated **visual and environmental systems**: fog and skybox, terrain, lighting and shadows, particles, water, and animated weapon / scene elements.
 
-For the original split of tasks across teammates, see [Member Contributions](#member-contributions) below.
-
 ---
 
 ## Game Summary
